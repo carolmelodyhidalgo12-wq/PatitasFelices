@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PatitasFelices</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body >
+     
+<!--NAVEGADOR-->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary px-5">
+    <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="https://scontent.flim29-1.fna.fbcdn.net/v/t1.15752-9/527744243_1140233031257441_5558189852697203946_n.png?stp=dst-png_s480x480&_nc_cat=109&ccb=1-7&_nc_sid=0024fc&_nc_ohc=lMvYuJOHVVcQ7kNvwH0JivS&_nc_oc=AdkBY73tJRSIMA8cXLnBDBzXDRz1aaxI80eUVgCYMUdpIMmzRgsLbEzSjSCFRstZFTU8Vs414FQWtur53StEXZQu&_nc_zt=23&_nc_ht=scontent.flim29-1.fna&oh=03_Q7cD3AFP9PtrF0tzmhwlB4amhqMWUkgiRdqu47BOtCTY5OmO7g&oe=68C61D87" alt="logo" width="59" height="55" class="d-inline-block align-text-top me-2">
+      <span class="text-secondary">PatitasFelices</span> 
+    </a>
+    <!-- boton desplegable para celular-->    <!-- se ordena en la parte izquierda de la pc -->
+     
+     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+     </button>
+    
+     <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-center text-lg-start w-100 justify-content-center">
+        <li class="nav-item">
+          <a class="nav-link active px-5" aria-current="page" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-5" href="sobre-nosotras.html">Sobre Nosotras</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link px-5" href="contacto.html">Contacto</a>
+        </li>
+
+      </ul>
+      <form class="d-flex ms-auto justify-content-center mt-2 mt-lg-0" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+     </div>
+      </div>
+  </nav>
+
+ <!-- carrusel de imágenes -->
+<section class="carousel-section"> 
+  <div class="container"> 
+    <div id="carousel" class="carousel slide" data-bs-ride="carousel">
+
+      <!--Botones indicadores-->
+
+      <div class="carousel-indicators">
+       <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+       <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="Slide 2" ></button>
+       <button type="button" data-bs-target="#carousel" data-bs-slide-to="2" aria-label="Slide 3" ></button>
+    </div>
+
+    <!-- los slides -->
+     <div class="carousel-inner">
+      <div class="carousel-item active">
+       <img src="https://www.clarin.com/2018/11/23/Mu7yt0d-o_720x0__1.jpg" class="d-block w-100" alt="...">
+       <div class="carousel-caption">
+        <h5>El amor no tiene raza sólo corazón</h5>
+        <p>Acompáñanos en este viaje para ayudar a estos pequeños a darles un hogar y una mejor vida</p>
+       </div>
+      </div>
+     <div class="carousel-item">
+      <img src="https://journal.iaabcfoundation.org/wp-content/uploads/2021/02/Flaisher-Grinberg-cover-1-1024x546.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://blog.gudog.com/wp-content/uploads/2019/08/dogs-with-bows-and-touch.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+     </button>
+    </div>
+    </div>
+
+</section>
+<section class="hero-section">
+  <div class="container">
+    <br><br>
+    <h1>Bienvenidos a nuestro refugio digital</h1>
+    <p>
+      Somos <strong>Patitas Felices</strong>, un refugio dedicado a rescatar, cuidar y encontrar hogares amorosos para perritos en situación de abandono.  
+      Creemos en el poder de la unión y la tecnología para conectar vidas y transformar historias.  
+      ¡Cada patita cuenta!
+    </p>
+    <img src="https://cdn.leonardo.ai/users/f16ea461-ef8e-4737-8b94-f9068e9202ac/generations/3b6ed8a0-ea5d-41b9-a5e3-c108287c15f9/segments/3:4:1/Lucid_Origin_Crea_una_imagen_donde_se_observen_varios_perritos_2.jpg" alt="perritos" class="hero-img">
+    <br><br><br><br>
+  </div>
+</section>
+ 
+<section class="objetivo-section">
+  <br>
+  <h2>¿Cuál es el objetivo de "PatitasFelices"? </h2>
+  <br>
+  <p>En <strong>PatitasFelices</strong> trabajamos para rescatar y proteger a los perritos en situación de abandono, dándoles un refugio seguro mientras esperan encontrar un hogar lleno de amor. Nuestro objetivo es fomentar la adopción responsable, crear conciencia sobre el cuidado y respeto hacia los animales, y promover la esterilización y vacunación para que cada patita tenga la oportunidad de una vida digna y feliz.</p>
+  
+   <br><br>
+   <h4 class="letra">Nuestra misión en "Patitas Felices" es trabajar por un mundo donde cada animal tenga un hogar lleno de amor y cuidado.</h4>
+   </section>
+   
+   
+
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    
+</body>
+</html
